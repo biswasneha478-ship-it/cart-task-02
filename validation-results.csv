@@ -1,0 +1,4 @@
+case_id,case_type,input_summary,expected_result,observed_result,evidence_file,status
+TC-01,Normal,"PRODUCT-003 (price 147, stock 18) added, qty increased to 2","Cart shows qty 2 and subtotal 294","Cart showed qty 2 and subtotal 294","evidence/tc01-normal.png","PASS"
+TC-02,Empty/Missing,"Initial load with empty cart","Cart shows 'Cart is empty.' and subtotal 0","Cart showed 'Cart is empty.' and subtotal 0","evidence/tc02-empty-missing.png","PASS"
+TC-03,Constraint Violation,"PRODUCT-005 with stock 0","Add button is disabled; cannot add to cart","Add button was disabled and subtotal remained unchanged","evidence/tc03-constraint.png","PASS"

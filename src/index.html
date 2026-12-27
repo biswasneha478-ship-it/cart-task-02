@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart Interactions Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Cart Interactions Demo (Synthetic Data)</h1>
+    <p id="status-msg" class="status" role="status"></p>
+
+    <section class="grid">
+      <div>
+        <h2>Products</h2>
+        <div id="products"></div>
+      </div>
+
+      <div>
+        <h2>Cart</h2>
+        <div id="cart"></div>
+        <div class="summary">
+          <strong>Subtotal: ₹<span id="subtotal">0</span></strong>
+          <button id="clear-cart" type="button">Clear Cart</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
